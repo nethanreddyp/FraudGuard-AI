@@ -1,0 +1,24 @@
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+.env
+secrets.toml
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Dataset
+data/creditcard.csv
+
+# Model files (keep local if too large)
+*.pth
+*.pkl
+
+.streamlit/secrets.toml
+.DS_Store

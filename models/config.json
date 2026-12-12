@@ -1,0 +1,6 @@
+{
+    "input_dim": 30,
+    "threshold": 6.92134428024292,
+    "epochs": 8,
+    "threshold_percentile": 99.5
+}
